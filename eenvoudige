@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mijn super simpele site</title>
+    <meta name="description" content="Een minimalistische starters-template gehost op Vercel via GitHub." />
+    <style>
+      :root { --bg: #0f172a; --card: #111827; --text: #e5e7eb; --muted:#9ca3af; --accent:#22d3ee; }
+      * { box-sizing: border-box }
+      html, body { height: 100% }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+        color: var(--text);
+        background: radial-gradient(1200px 800px at 80% -10%, rgba(34,211,238,.08), transparent 60%),
+                    radial-gradient(1000px 600px at 20% 110%, rgba(34,211,238,.05), transparent 60%),
+                    var(--bg);
+        display: grid;
+        place-items: center;
+        padding: 24px;
+      }
+      .card {
+        width: min(720px, 95vw);
+        background: rgba(17,24,39,.6);
+        backdrop-filter: blur(8px);
+        border: 1px solid rgba(255,255,255,.06);
+        border-radius: 20px;
+        padding: 28px;
+        box-shadow: 0 10px 30px rgba(0,0,0,.4);
+      }
+      h1 { font-size: clamp(28px, 4vw, 40px); margin: 0 0 8px }
+      p { line-height: 1.6; margin: 0 0 16px }
+      code { background: rgba(255,255,255,.06); padding: 2px 6px; border-radius: 6px }
+      .row { display:flex; flex-wrap: wrap; gap: 10px; margin-top: 18px }
+      a.btn {
+        text-decoration: none; color: var(--bg); background: var(--accent);
+        padding: 10px 14px; border-radius: 999px; font-weight: 600;
+      }
+      footer { margin-top: 18px; color: var(--muted); font-size: 14px }
+    </style>
+  </head>
+  <body>
+    <main class="card" role="main">
+      <h1>Hallo, wereld! 👋</h1>
+      <p>Dit is een super simpele statische site. Bewerk <code>index.html</code>, commit naar GitHub en Vercel deployt automatisch.</p>
+      <div class="row">
+        <a class="btn" href="https://vercel.com/docs" target="_blank" rel="noreferrer noopener">Vercel docs</a>
+        <a class="btn" href="https://docs.github.com/en" target="_blank" rel="noreferrer noopener">GitHub docs</a>
+      </div>
+      <footer>Gemaakt met ♥︎. Verwijder of pas deze tekst gerust aan.</footer>
+    </main>
+  </body>
+</html>
